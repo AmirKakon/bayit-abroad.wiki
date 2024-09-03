@@ -14,6 +14,7 @@ By signing up to our website, you can view and track the orders that you have ma
 3. Delivery and pickup app for delivery drivers. This would include the order details, contact information of the recipient, and an option to write if an item was returned damaged or broken.
 4. Form items databsae table to hold actual amount of each item in warehouse. and display this in the UI.
 5. Full authentication with backend using JWT. (The backbone currently exists, need to implement unique uid for this to work)
+6. payment from the website (via Stripe)
 
 ## References
 1. [Use Case Strategy](https://docs.google.com/document/d/1o6XdqlS6M1dP0dLtRmSM4XhfcEMVto1ziQOFg0Kf4GI/edit?usp=sharing)
