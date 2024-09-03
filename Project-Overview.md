@@ -4,19 +4,19 @@ We deliver and pick up right to your door so that you have a hassle-free experie
 By signing up to our website, you can view and track the orders that you have made.
 
 ## Features
-User can create new orders according to their prefered items and travel dates.
-Item prices are updates real time with usd/nis conversion rates.
-User can select delivery dates and total price will be calculated accordingly.
-User will receive email upon completing order to be able to review later. Email has redirect link to order summary on the website.
-User can search for order after it has been created by orderId.
-User can request to see the company in any city.
-User can contact the company via email or whatsapp.
-User can sign up and log in to the account.
-Logged in users can edit their name, and view orders that they have created in the past.
-Backend is built on RESTful concept.
-Backend has parameter checker and error handling.
-Backend has implementation for JWT authroization on every api call, with an auth token of 15 min and refresh token of 30 days. (currently not in use)
-Backend uses env variables to run development or production endpoints.
+* User can create new orders according to their prefered items and travel dates.
+* Item prices are updates real time with usd/nis conversion rates.
+* User can select delivery dates and total price will be calculated accordingly.
+* User will receive email upon completing order to be able to review later. Email has redirect link to order summary on the website.
+* User can search for order after it has been created by orderId.
+* User can request to see the company in any city.
+* User can contact the company via email or whatsapp.
+* User can sign up and log in to the account.
+* Logged in users can edit their name, and view orders that they have created in the past.
+* Backend is built on RESTful concept.
+* Backend has parameter checker and error handling.
+* Backend has implementation for JWT authroization on every api call, with an auth token of 15 min and refresh token of 30 days. (currently not in use)
+* Backend uses env variables to run development or production endpoints.
 
 
 ## Technologies Used
