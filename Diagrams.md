@@ -1,5 +1,3 @@
-# BayitAbroad Diagrams
-
 ## Overview
 
 ### BPMN
